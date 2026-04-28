@@ -63,3 +63,8 @@ button:active {
     background-color: hsl(35, 100%, 75%);
 }
 
+@media (max-width: 768px) {
+    #calculator {
+        overflow-x: auto;
+    }
+}
